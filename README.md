@@ -1,16 +1,13 @@
-## Hi there 👋
+### XinnFN
 
-<!--
-**XinnFN/XinnFN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building desktop/web apps, automation scripts, and small utilities. Most of my main projects live in private repos.
 
-Here are some ideas to get you started:
+**Selected Work (Private)**
+- **MCBLauncher**
+- **NexaMotion**
+- **MyAnimeIn**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Public**
+- [GhostPass](https://github.com/XinnFN/GhostPass)
+- [Ea.Activation](https://github.com/XinnFN/Ea.Activation)
+- [FIFASquadFileDownloader](https://github.com/XinnFN/FIFASquadFileDownloader) — Clientless squadfile downloader (fork)
